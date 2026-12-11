@@ -1,7 +1,7 @@
 # SoundCloud Telegram Bot
 
 A Telegram bot written in PHP that searches SoundCloud and sends tracks and playlists to users.
-It runs on plain shared hosting (cPanel): no ffmpeg and no cron job for tokens.
+It runs on plain shared hosting (cPanel).
 
 [فارسی](README.fa.md)
 
