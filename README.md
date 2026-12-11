@@ -68,6 +68,10 @@ If you change `.env`, restart the madeline process.
 - Tracks larger than 30 MB (about 31 minutes) are refused before anything is downloaded.
 - Audio is downloaded as SoundCloud's 128 kbps MP3 HLS stream.
 
+## Sample
+
+Sample Bot : [@SoundCloudHub_Bot](https://t.me/SoundCloudHub_Bot)
+
 ## Legal
 
 The [SoundCloud API Terms of Use](https://developers.soundcloud.com/docs/api/terms-of-use) restrict downloading and copying content.
