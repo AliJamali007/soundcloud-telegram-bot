@@ -2,7 +2,7 @@
 
 A Telegram bot written in PHP that searches SoundCloud and sends tracks and playlists to users.
 It runs on plain shared hosting (cPanel).
-Sample Bot : @SoundCloudHubBot
+Sample Bot : @SoundCloudHub_Bot
 
 [فارسی](README.fa.md)
 
