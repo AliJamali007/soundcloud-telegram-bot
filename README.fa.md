@@ -2,7 +2,8 @@
 
 ربات تلگرامی نوشته‌شده با PHP که در ساندکلاد جستجو می‌کند و ترک‌ها و پلی‌لیست‌ها را برای کاربر می‌فرستد.
 روی هاست اشتراکی
-ربات نمونه : @SoundCloudHub_Bot
+
+ربات نمونه : [@SoundCloudHub_Bot](https://t.me/SoundCloudHub_Bot)
 
 [English](README.md)
 
