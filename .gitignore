@@ -1,0 +1,16 @@
+# secrets and runtime state
+.env
+storage/*
+!storage/.htaccess
+!storage/.gitkeep
+
+# logs and third-party downloads
+*.log
+error_log
+*.phar
+*.phar.lock
+madeline.php
+madeline.version
+*.madeline
+bot.madeline/
+vendor/

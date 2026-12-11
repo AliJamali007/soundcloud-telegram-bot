@@ -1,0 +1,5 @@
+# Never serve secrets, logs, sessions, state or CLI-only code
+<FilesMatch "(^\.|\.(env|log|txt|json|lock|madeline|sql|md)$|^error_log$)">
+    Require all denied
+</FilesMatch>
+RedirectMatch 403 (?i)/(bot\.madeline|storage|scripts|lang|getid3|assets)(/|$)
